@@ -4773,9 +4773,12 @@ function markHalfway(no){ try{ localStorage.setItem(halfwayKey(no),"1") }catch(e
 function finaleKey(no){ return "kava.finale."+no }
 /* Season 9 was signed off from the old github.io address, and the note saying
    so stayed there when the site moved. Recorded here instead, so the new
-   address cannot offer to post it a second time. */
+   address cannot offer to post it a second time.
+   Season 10 the same way: its last night went in after the phone had lost its
+   storage, Harold posted the standings himself, and Season 11 opened on
+   6 December 2026. */
 function finaleDone(no){
-  const signedOffThrough=9;   // inside, not a const up here: the startup render calls this
+  const signedOffThrough=10;  // inside, not a const up here: the startup render calls this
   if(no<=signedOffThrough) return true;
   try{ return localStorage.getItem(finaleKey(no))==="1" }catch(e){ return false }
 }

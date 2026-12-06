@@ -1770,7 +1770,7 @@ function draw(){
     '<button role="menuitemradio" data-s="'+s.k+'" aria-checked="'+(s.k===sortK)+'">'
     +'<span class="ic" aria-hidden="true">'+s.ic+'</span><span><b>'+s.t+'</b><small>'+s.note+'</small></span></button>').join("");
   $("#thMetric").textContent=SORT().col;
-  $("#sortNote").textContent=SORT().k==="r"?(SEASON?"Places need "+NEED+" of "+(FINAL?SDATES.length:seasonExpected())+" nights. ":"")+"Ties: more games, then name."
+  $("#sortNote").textContent=SORT().k==="r"?(SEASON?(NEED?"Places need "+NEED+" of "+(FINAL?SDATES.length:seasonExpected())+" nights. ":"Places need half the season’s nights. "):"")+"Ties: more games, then name."
       :(SORT().note||"");
   $("#awayBtn").innerHTML=gn.length?(showAway?"Hide the "+gn.length+" away":"Show "+gn.length+" away — not on the board right now"):"";
   $("#awayBtn").style.display=gn.length?"":"none";
