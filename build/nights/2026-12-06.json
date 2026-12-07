@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-06",
+ "games": [
+  [
+   "Harold",
+   "Stevo",
+   "b"
+  ],
+  [
+   "Gabriel",
+   "Joe",
+   "w"
+  ],
+  [
+   "Brett",
+   "Diego",
+   "w"
+  ],
+  [
+   "Brione",
+   "Vinny",
+   "w"
+  ],
+  [
+   "Brian O",
+   "Peter",
+   "w"
+  ],
+  [
+   "Omar Cruz",
+   "Arabella",
+   "w"
+  ],
+  [
+   "Sam",
+   "Kyle",
+   "b"
+  ],
+  [
+   "Anton",
+   "Bob",
+   "w"
+  ],
+  [
+   "Maddie",
+   "Josh",
+   "b"
+  ],
+  [
+   "Shawn A",
+   "Zack",
+   "b"
+  ],
+  [
+   "Jacob T.",
+   "Jenny",
+   "b"
+  ],
+  [
+   "Kyle",
+   "Brian O",
+   "w"
+  ],
+  [
+   "Josh",
+   "Omar Cruz",
+   "w"
+  ],
+  [
+   "Zack",
+   "Anton",
+   "w"
+  ],
+  [
+   "Jenny",
+   "Gabriel",
+   "b"
+  ],
+  [
+   "Stevo",
+   "Brett",
+   "b"
+  ],
+  [
+   "Sean M.",
+   "Brione",
+   "b"
+  ],
+  [
+   "Bob",
+   "Maddie",
+   "w"
+  ],
+  [
+   "Joe",
+   "Shawn A",
+   "w"
+  ],
+  [
+   "Diego",
+   "Jacob T.",
+   "w"
+  ],
+  [
+   "Vinny",
+   "Harold",
+   "b"
+  ],
+  [
+   "Peter",
+   "Sam",
+   "b"
+  ],
+  [
+   "Kyle",
+   "Josh",
+   "w"
+  ],
+  [
+   "Gabriel",
+   "Brione",
+   "w"
+  ],
+  [
+   "Brett",
+   "Zack",
+   "w"
+  ],
+  [
+   "Harold",
+   "Sam",
+   "b"
+  ],
+  [
+   "Bob",
+   "Joe",
+   "w"
+  ],
+  [
+   "Brian O",
+   "Anton",
+   "w"
+  ],
+  [
+   "Jenny",
+   "Diego",
+   "w"
+  ],
+  [
+   "Omar Cruz",
+   "Sean M.",
+   "w"
+  ],
+  [
+   "Arabella",
+   "Stevo",
+   "b"
+  ],
+  [
+   "Maddie",
+   "Peter",
+   "w"
+  ],
+  [
+   "Shawn A",
+   "Daniel",
+   "w"
+  ],
+  [
+   "Jacob T.",
+   "Vinny",
+   "w"
+  ],
+  [
+   "Gabriel",
+   "Brett",
+   "w"
+  ],
+  [
+   "Stevo",
+   "Kyle",
+   "w"
+  ],
+  [
+   "Josh",
+   "Jenny",
+   "w"
+  ],
+  [
+   "Brione",
+   "Omar Cruz",
+   "b"
+  ],
+  [
+   "Zack",
+   "Bob",
+   "b"
+  ],
+  [
+   "Sam",
+   "Brian O",
+   "w"
+  ],
+  [
+   "Joe",
+   "Maddie",
+   "b"
+  ],
+  [
+   "Anton",
+   "Jacob T.",
+   "w"
+  ],
+  [
+   "Diego",
+   "Arabella",
+   "b"
+  ],
+  [
+   "Daniel",
+   "Harold",
+   "b"
+  ],
+  [
+   "Sean M.",
+   "Shawn A",
+   "w"
+  ],
+  [
+   "Bob",
+   "Gabriel",
+   "w"
+  ],
+  [
+   "Brett",
+   "Omar Cruz",
+   "b"
+  ],
+  [
+   "Josh",
+   "Sam",
+   "w"
+  ],
+  [
+   "Stevo",
+   "Sean M.",
+   "w"
+  ],
+  [
+   "Harold",
+   "Jenny",
+   "w"
+  ],
+  [
+   "Brione",
+   "Anton",
+   "b"
+  ],
+  [
+   "Maddie",
+   "Zack",
+   "b"
+  ],
+  [
+   "Arabella",
+   "Brian O",
+   "b"
+  ],
+  [
+   "Vinny",
+   "Diego",
+   "w"
+  ],
+  [
+   "Jacob T.",
+   "Joe",
+   "w"
+  ]
+ ],
+ "byes": [
+  [
+   "Sean M.",
+   1
+  ],
+  [
+   "Arabella",
+   1
+  ],
+  [
+   "Vinny",
+   1
+  ]
+ ],
+ "seeds": {
+  "Peter": 700,
+  "Kyle": 1575
+ },
+ "new": [
+  {
+   "n": "Peter",
+   "d": "U1000"
+  },
+  {
+   "n": "Kyle",
+   "d": "over 1400"
+  }
+ ]
+}
